@@ -1,4 +1,5 @@
 📉 Customer Churn Prediction
+
 📌 Problem Statement
 Customer churn is a major challenge for subscription-based businesses such as telecom companies. Acquiring new customers is significantly more expensive than retaining existing ones.
 The goal of this project is to predict which customers are likely to churn so that businesses can take proactive retention actions and reduce revenue loss.
